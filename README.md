@@ -1,12 +1,17 @@
 # 🎯 Sorteador de Números
 
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=%23323330)
+![Alura Challenge](https://img.shields.io/badge/Alura-Challenge-%23167BF7?style=for-the-badge)
+
 Aqui você encontra a documentação completa do projeto **Sorteador de Números**, uma aplicação web desenvolvida para realizar sorteios personalizados de forma rápida, segura e visualmente atraente.
 
 ---
 
 ## 📖 Descrição do Projeto
 
-O **Sorteador de Números** é uma ferramenta utilitária interativa que permite ao usuário gerar uma quantidade específica de números aleatórios dentro de um intervalo definido (mínimo e máximo). A aplicação foi projetada com foco em integridade de dados e excelente experiência de uso, sendo ideal para sorteios, dinâmicas de grupo, jogos ou tomadas de decisão.
+O **Sorteador de Números** é uma aplicação utilitária interativa desenvolvida como um desafio (Challenge) proposto pela **Alura**. A ferramenta permite ao usuário gerar uma quantidade específica de números aleatórios dentro de um intervalo definido (mínimo e máximo). A aplicação foi projetada com foco em integridade de dados e excelente experiência de uso, sendo ideal para sorteios, dinâmicas de grupo, jogos ou tomadas de decisão.
 
 O principal diferencial do projeto é o tratamento rigoroso das regras de negócio diretamente no ecossistema do cliente (Front-End), impedindo loops infinitos no navegador e garantindo que o usuário receba feedbacks claros sobre os dados inseridos.
 
@@ -42,6 +47,14 @@ A interface foi projetada seguindo tendências modernas de design escuro (*Dark 
 * **CSS3 Moderno:** Uso de Flexbox para alinhamento, variáveis de transição, pseudo-elementos e animações baseadas em `@keyframes`.
 * **JavaScript (ES6+):** Manipulação dinâmica do DOM, tratamento de arrays (`map`, `includes`, `sort`), estruturas de repetição controladas e funções de callback.
 * **Google Fonts:** Tipografia selecionada através das fontes *Chakra Petch* (para elementos numéricos e títulos) e *Inter* (para textos informativos).
+
+---
+
+## 🎓 O Desafio da Alura
+
+Este projeto faz parte do ecossistema de desafios práticos da **Alura**, desenvolvido com o objetivo de consolidar conceitos avançados de manipulação do DOM e lógica com arrays em JavaScript puro. 
+
+A proposta central do desafio foi ir além do sorteio básico, exigindo que o desenvolvedor criasse travas de segurança (como impedir que o campo `De` seja maior que `Até`) e gerenciasse os estados do ecossistema front-end de forma inteligente para entregar uma experiência fluida e sem bugs.
 
 ---
 
