@@ -75,13 +75,20 @@ body::before {
     width: 130px;
     height: 72px;
     border-radius: 16px;
-    background-color: #FFF;
-    border: none;
-    color: #1875E8;
+    background-color: rgba(4, 24, 50, 0.6);
+    border: 1px solid #1875E8;
+    color: #FFF;
     padding: 2rem;
     font-size: 24px;
     font-weight: 700;
     font-family: 'Inter', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.container__input:focus {
+    outline: none;
+    box-shadow: 0 0 15px rgba(24, 117, 232, 0.6);
+    border-color: #539eff;
 }
 
 .container__botoes {
@@ -99,17 +106,25 @@ body::before {
     font-weight: 700;
     border: none;
     cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.container__botao:hover {
+    background: #2582f7;
+    box-shadow: 0 0 20px rgba(24, 117, 232, 0.8);
+    transform: translateY(-2px);
 }
 
 .container__botao-desabilitado {
     border-radius: 16px;
-    background: #6f6f70;
+    background: rgba(111, 111, 112, 0.3);
     padding: 16px 24px;
     font-size: 24px;
     width: 100%;
     font-weight: 700;
-    border: none;
+    border: 1px solid rgba(255,255,255,0.1);
     cursor: not-allowed;
+    color: rgba(255,255,255,0.3);
 }
 
 h1 {
@@ -148,4 +163,21 @@ button:disabled {
     h1 {
         font-size: 50px;
     }
+}
+
+@keyframes neonPulse {
+    0% { transform: scale(0.95); opacity: 0; }
+    50% { transform: scale(1.05); filter: drop-shadow(0 0 15px #1875E8); }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.numero-sorteado {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 36px; 
+    color: #00ffcc;
+    display: inline-block;
+    margin: 0 4px;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+    animation: neonPulse 0.5s ease-out forwards;
 }
