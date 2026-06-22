@@ -79,7 +79,9 @@ A organização do código segue o padrão minimalista para aplicações Front-E
 sorteador-numeros/
 │
 ├── img/
-│   ├── ia.png          # Imagem decorativa da interface
+│   ├── ia.png          # Imagem decorativa da interface (Não utilizada mais)
+│   ├── wojak-pointing.png          # Imagem decorativa da interface
+│   ├── monkey-pondering.png          # Imagem decorativa da interface
 │   ├── code.png        # Textura de fundo do body
 │   └── Ruido.png       # Textura de ruído visual do container
 │
