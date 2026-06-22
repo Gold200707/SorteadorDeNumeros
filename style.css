@@ -181,3 +181,8 @@ button:disabled {
     text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
     animation: neonPulse 0.5s ease-out forwards;
 }
+
+.modo-efeito-para-wojak {
+    filter: invert(1) drop-shadow(0 0 15px #00ffcc);
+    animation: neonPulse 0.4s ease-out forwards;
+}

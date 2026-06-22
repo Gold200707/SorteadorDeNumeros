@@ -35,6 +35,10 @@ function sortear() {
     let resultado = document.getElementById("resultado");
     resultado.innerHTML = `<label class="texto__paragrafo">Números sorteados: ${numerosHTML}</label>`;
 
+    let imagemReacao = document.getElementById("imagem-reacao");
+    imagemReacao.src = "./img/wojak-pointing.png";
+    imagemReacao.classList.add(".modo-efeito-para-wojak");
+
     alterarStatusBotao(true);
 }
 
@@ -65,6 +69,10 @@ function reiniciar() {
     document.getElementById("de").value = "";
     document.getElementById("ate").value = "";
     document.getElementById("resultado").innerHTML = '<label class="texto__paragrafo">Números sorteados: nenhum até agora</label>';
+
+    let imagemReacao = document.getElementById("imagem-reacao");
+    imagemReacao.src = "./img/monkey-pondering.png";
+    imagemReacao.classList.remove(".modo-efeito-para-wojak");
 
     alterarStatusBotao(false);
 }
